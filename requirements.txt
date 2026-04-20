@@ -1,0 +1,2 @@
+# Used when no gs_dump/gsql/psql on the server (wheel bundles libpq; not the CLI client).
+psycopg2-binary>=2.8.6,<3
